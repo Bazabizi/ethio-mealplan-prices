@@ -1,16 +1,16 @@
 {
   "file": "prices.json",
-  "sha256": "478df7445dee21736cd6b845121e4ea413e08b71922923bfb7c73946e86bfa60",
-  "etag": "\"478df7445dee21736cd6b845121e4ea4\"",
-  "contentHash": "8cb6e39c87204aa3ca475d7a90578af536097652bfd102d5d7b73d41505d147b",
-  "bytes": 58345,
-  "generatedAt": "2026-12-19T21:11:11Z",
-  "today": "2026-12-20",
+  "sha256": "41c01c0e69e08abebe73443b6414c7783e7a3b0b7d893cf542b1eb9b404eeec8",
+  "etag": "\"41c01c0e69e08abebe73443b6414c778\"",
+  "contentHash": "f8119a8b8f69fda9a32a16fb1c417b76acfa241835e1b817f5d8c81af648f1fa",
+  "bytes": 58762,
+  "generatedAt": "2026-12-22T00:25:38Z",
+  "today": "2026-12-22",
   "fixture": true,
-  "prices": 162,
+  "prices": 163,
   "stale": 63,
   "bySourceKind": {
-    "store": 98,
+    "store": 99,
     "fixture": 63,
     "wb": 1
   }
